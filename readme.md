@@ -1,3 +1,14 @@
+> **📌 Attribution / Mualliflik**
+>
+> This repository is a copy of **[Mark LVII](https://github.com/FatihMakes/Mark-LVII)**, created and written by **[FatihMakes](https://github.com/FatihMakes)**. All of the code is theirs.
+> My part: I installed and set it up on Windows, configured it to answer in **Uzbek**, and documented the issues I hit along the way (wrong microphone picked by default, proactive audio swallowing the first question, a `.gitignore` that did not actually exclude the API key file).
+>
+> Ushbu repozitoriy **FatihMakes** tomonidan yaratilgan **Mark LVII** loyihasining nusxasi. Barcha kod asl muallifga tegishli. Men uni Windows'da o'rnatdim, **o'zbek tilida** javob beradigan qilib sozladim va yo'lda uchragan muammolarni hujjatlashtirdim.
+>
+> Licensed under **CC BY-NC 4.0** (see [LICENSE](LICENSE)) — attribution required, no commercial use.
+
+---
+
 # ⚙️ MARK LVII (57)
 ### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
 

@@ -48,3 +48,16 @@ desktop.ini
 logs/
 downloads/
 screenshots/
+
+# ── Clean duplicates of the secret patterns above ──────────────────────────
+# git does not support a comment after a pattern on the same line, so the
+# annotated entries above never matched. These plain lines do.
+config/api_keys.json
+config/certs/
+config/whatsapp_web/
+memory/routines.json
+
+# ── Local run logs ─────────────────────────────────────────────────────────
+run_out.txt
+run_err.txt
+setup_log.txt
